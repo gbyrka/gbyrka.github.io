@@ -3,7 +3,7 @@ import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 const workspace=new URL('../../',import.meta.url);
-const projects=new Set(['games','multiplayer','dock','park','hamster','sokoban']);
+const projects=new Set(['games','multiplayer','dock','park','hamster','sokoban','shift']);
 const types={html:'text/html',css:'text/css',js:'text/javascript',mjs:'text/javascript',json:'application/json',svg:'image/svg+xml',png:'image/png',jpg:'image/jpeg',webp:'image/webp',wasm:'application/wasm',gz:'application/gzip',zip:'application/zip',txt:'text/plain'};
 export function createPreviewServer(){return createServer(async(req,res)=>{
   try{

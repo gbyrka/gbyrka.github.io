@@ -5,9 +5,9 @@ this repository's `index.html`; the former `/games/` entry redirects here with
 `location.replace`, preserving its query string and category fragment. A
 noscript refresh and ordinary link also reach the homepage without JavaScript.
 
-The catalog retains all 13 cards: eight multiplayer games, four Keyboard games
-(with **SimCity** first), and SOKOBAN under Keyboard and mobile. Game URLs remain
-unchanged, including `/games/simcity2000/`. POP and SCRABBLE remain unlisted.
+The catalog has 14 cards: eight multiplayer games, four Keyboard games
+(with **SimCity** first), and Past Shift and SOKOBAN under Keyboard and mobile.
+POP and SCRABBLE remain unlisted.
 
 ## Shared files
 
