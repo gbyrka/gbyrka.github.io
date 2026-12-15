@@ -5,7 +5,7 @@ this repository's `index.html`; the former `/games/` entry redirects here with
 `location.replace`, preserving its query string and category fragment. A
 noscript refresh and ordinary link also reach the homepage without JavaScript.
 
-The catalog has 14 cards: eight multiplayer games, four Keyboard games
+The catalog has 15 cards with nine multiplayer games, four Keyboard games
 (with **SimCity** first), and Past Shift and SOKOBAN under Keyboard and mobile.
 POP and SCRABBLE remain unlisted.
 
